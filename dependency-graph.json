@@ -1,0 +1,31 @@
+{
+  "app.js": [
+    "controller/error.js",
+    "modles/user.js"
+  ],
+  "controller/auth.js": [
+    "modles/user.js"
+  ],
+  "controller/error.js": [],
+  "controller/product.js": [
+    "modles/cart-item.js",
+    "modles/cart.js",
+    "modles/order.js",
+    "modles/products.js",
+    "util/database.js",
+    "util/file.js",
+    "util/path.js"
+  ],
+  "middleware/Is-auth.js": [],
+  "modles/cart-item.js": [],
+  "modles/cart.js": [],
+  "modles/order.js": [],
+  "modles/products.js": [],
+  "modles/user.js": [
+    "util/database.js"
+  ],
+  "public/js/main.js": [],
+  "util/database.js": [],
+  "util/file.js": [],
+  "util/path.js": []
+}

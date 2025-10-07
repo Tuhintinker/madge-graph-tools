@@ -1,0 +1,4 @@
+digraph FunctionGraph {
+  rankdir=LR;
+  node [shape=box, style=filled, fillcolor="#eef5ff", color="#6699cc", fontname="Segoe UI" ];
+}

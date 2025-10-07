@@ -1,0 +1,24 @@
+{
+  "name": "madge",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "graph": "node generate-graph.js .",
+    "graph:svg": "node generate-graph.js . --format svg",
+    "graph:all": "node generate-graph.js . --format svg --extensions js,jsx,ts,tsx --show-circular --show-orphans",
+    "graph:functions": "node generate-function-graph.js ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "madge": "^8.0.0",
+    "yargs": "^17.7.2",
+    "@babel/parser": "^7.25.0",
+    "@babel/traverse": "^7.25.0",
+    "fast-glob": "^3.3.2"
+  }
+}
